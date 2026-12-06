@@ -1,8 +1,16 @@
 # WakeDeck
 
-> **Status:** Early Scaffold / Planning
+> **Status:** `v0.1.0` — Working Python CLI (stdlib only, no dependencies)
 
-Cross-platform **Wake-on-LAN + SSH/RDP/SMB quick-launcher** with live online status checks for managing a multi-machine homelab or workstation fleet.
+Cross-platform **Wake-on-LAN + TCP host reachability** CLI for managing a multi-machine homelab or workstation fleet.
+
+## Usage
+
+```bash
+python src/main.py wake AA:BB:CC:DD:EE:FF --broadcast 10.10.10.255
+python src/main.py ping 10.10.10.11 --port 445
+python src/main.py status fleet.json
+```
 
 ## Planned Features
 
